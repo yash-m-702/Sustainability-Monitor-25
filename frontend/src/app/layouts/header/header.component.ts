@@ -44,13 +44,8 @@ export class HeaderComponent implements OnInit {
 
   languages: { name: string, code: string }[] = [
     { name: 'English', code: 'en' },
-    { name: 'Français', code: 'fr' },
-    { name: 'Español', code: 'es' },
-    { name: 'Deutsch', code: 'de' },
-    { name: 'Italiano', code: 'it' }, 
-    { name: 'Nederlands', code: 'nl' },
-    { name: '中文', code: 'zh' },
-    { name: 'العربية', code: 'ar' }
+    { name: 'Spanish', code: 'es' },
+    { name: 'Deutsch', code: 'de' }
   ];
   
  

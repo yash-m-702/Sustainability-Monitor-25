@@ -1,13 +1,8 @@
 {
    "LANG_NAME": {
     "ENGLISH": "Englisch",
-    "FRANCAIS": "Französisch",
     "ESPAGNOL": "Spanisch",
-    "DEUTSCH": "Deutsch",
-    "ITALIANO": "Italienisch",
-    "NEDERLANDS": "Niederländisch",
-    "CHINESE": "Chinesisch",
-    "ARABIC": "Arabisch"
+    "DEUTSCH": "Deutsch"
   },
   "NAV": {
     "ABOUT": "Über uns",
